@@ -1,34 +1,47 @@
 # Hi, I'm Disha 👋  
 
-🎓 Aspiring Data Analyst  
-📊 Skilled in Power BI, SQL, and Python  
-💡 Passionate about turning data into meaningful insights  
+🎯 Aspiring Data Analyst | Passionate about turning data into insights  
 
 ---
 
-## 🚀 Skills
-- 📊 Power BI (Dashboards, Data Visualization)
-- 🗄️ SQL (Joins, Queries, Data Analysis)
-- 🐍 Python (Pandas, Data Cleaning)
-- 📈 Excel (Data Analysis, Pivot Tables)
+## 💡 About Me  
+- 📊 Skilled in **SQL, Excel, Power BI**  
+- 📈 Interested in **Data Analysis & Visualization**  
+- 🔍 Love working with data to uncover meaningful insights  
+- 🚀 Currently building real-world data analytics projects  
 
 ---
 
-## 📌 Projects
-
-### 📊 Adidas Sales Analysis Dashboard
-- Built an interactive Power BI dashboard to analyze sales performance  
-- Identified key trends in regions, products, and retailers  
-- Tools Used: Power BI, Excel  
-
-👉 [View Project Repository](https://github.com/disha2093/Adidas-Sales-Analysis-Dashboard)
+## 🛠️ Tools & Technologies  
+- SQL  
+- Microsoft Excel  
+- Power BI  
+- Data Cleaning & Visualization  
 
 ---
 
-## 📫 Connect With Me
-- 💼 LinkedIn: [linkedin.com/in/disha-dhingra2003](https://www.linkedin.com/in/disha-dhingra2003)
-- 💻 GitHub: https://github.com/disha2093  
+## 📊 Featured Projects  
+
+### 📌 Sales Analytics Dashboard  
+- Built an interactive dashboard using Power BI  
+- Analyzed sales trends and performance  
+- Identified key business insights  
+
+### 📌 SQL Data Analysis Project  
+- Wrote complex queries to extract insights  
+- Performed joins, aggregations, and filtering  
 
 ---
 
-⭐ Always learning and improving!
+## 📈 GitHub Stats  
+
+
+---
+
+## 🤝 Connect With Me  
+- 💼 LinkedIn:www.linkedin.com/in/disha-dhingra2003
+- 📧 Email: dishadhingra2003@gmail.com 
+
+---
+
+⭐ Always learning and growing in the field of Data Analytics!
