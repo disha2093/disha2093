@@ -40,7 +40,7 @@
 
 ## 🤝 Connect With Me  
 - 💼 LinkedIn:www.linkedin.com/in/disha-dhingra2003
-- 📧 Email: dishadhingra2003@gmail.com 
+- 📧 Email: disha.dhingra2308@gmail.com
 
 ---
 
